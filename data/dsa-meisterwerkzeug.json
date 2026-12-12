@@ -1,0 +1,373 @@
+{
+  "plugin": {
+    "totalDownloads": 30,
+    "stargazers": 0,
+    "createdAt": "2026-11-27T18:24:12Z",
+    "latestReleaseAt": "2026-11-29T12:15:08Z",
+    "lastCommitDate": "2026-11-29T12:14:20Z",
+    "commitCountInLast24Months": 64,
+    "totalReleases": 5,
+    "releases": [
+      {
+        "publishedAt": "2026-11-27T20:06:45Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-11-27T20:09:47Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-28T07:47:04Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-11-28T07:55:10Z",
+        "downloads": 0
+      },
+      {
+        "publishedAt": "2026-11-29T12:15:08Z",
+        "downloads": 24
+      }
+    ],
+    "openIssues": [
+      {
+        "label": "documentation",
+        "createdAt": "2026-11-27T18:57:07Z"
+      },
+      {
+        "label": "question",
+        "createdAt": "2026-11-27T18:57:14Z"
+      },
+      {
+        "label": "other",
+        "createdAt": "2026-11-27T18:57:36Z"
+      },
+      {
+        "label": "feature_request",
+        "createdAt": "2026-11-27T18:57:42Z"
+      },
+      {
+        "label": "feature_request",
+        "createdAt": "2026-11-27T18:57:44Z"
+      },
+      {
+        "label": "feature_request",
+        "createdAt": "2026-11-27T18:57:46Z"
+      },
+      {
+        "label": "feature_request",
+        "createdAt": "2026-11-27T18:57:48Z"
+      },
+      {
+        "label": "feature_request",
+        "createdAt": "2026-11-27T18:57:49Z"
+      },
+      {
+        "label": "feature_request",
+        "createdAt": "2026-11-27T18:57:51Z"
+      },
+      {
+        "label": "documentation",
+        "createdAt": "2026-11-27T18:57:53Z"
+      },
+      {
+        "label": "other",
+        "createdAt": "2026-11-27T18:57:55Z"
+      }
+    ],
+    "closedIssues": [
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:07Z",
+        "closedAt": "2026-11-27T19:56:00Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:09Z",
+        "closedAt": "2026-11-27T19:55:17Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:11Z",
+        "closedAt": "2026-11-27T19:55:19Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:12Z",
+        "closedAt": "2026-11-27T19:55:30Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:14Z",
+        "closedAt": "2026-11-27T19:55:22Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:16Z",
+        "closedAt": "2026-11-27T19:55:44Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:18Z",
+        "closedAt": "2026-11-27T19:55:27Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:19Z",
+        "closedAt": "2026-11-27T19:55:26Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:21Z",
+        "closedAt": "2026-11-27T19:55:33Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:23Z",
+        "closedAt": "2026-11-27T19:55:34Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:25Z",
+        "closedAt": "2026-11-27T19:55:35Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:27Z",
+        "closedAt": "2026-11-27T19:55:35Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:28Z",
+        "closedAt": "2026-11-27T19:55:36Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:30Z",
+        "closedAt": "2026-11-27T19:55:22Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:32Z",
+        "closedAt": "2026-11-27T19:55:23Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:34Z",
+        "closedAt": "2026-11-27T19:55:44Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:36Z",
+        "closedAt": "2026-11-27T19:55:45Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:38Z",
+        "closedAt": "2026-11-27T19:55:31Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:39Z",
+        "closedAt": "2026-11-27T19:56:02Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:41Z",
+        "closedAt": "2026-11-27T19:55:39Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:44Z",
+        "closedAt": "2026-11-27T19:55:40Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:45Z",
+        "closedAt": "2026-11-27T19:55:26Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:47Z",
+        "closedAt": "2026-11-27T19:56:05Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:49Z",
+        "closedAt": "2026-11-27T19:55:46Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:51Z",
+        "closedAt": "2026-11-27T19:56:07Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:53Z",
+        "closedAt": "2026-11-27T19:56:09Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:55Z",
+        "closedAt": "2026-11-27T19:55:41Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:56Z",
+        "closedAt": "2026-11-27T19:55:20Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:56:58Z",
+        "closedAt": "2026-11-27T19:56:12Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:00Z",
+        "closedAt": "2026-11-27T19:56:15Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:01Z",
+        "closedAt": "2026-11-27T19:55:24Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:03Z",
+        "closedAt": "2026-11-27T19:55:21Z"
+      },
+      {
+        "originalLabel": "documentation",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:05Z",
+        "closedAt": "2026-11-27T19:55:48Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:09Z",
+        "closedAt": "2026-11-27T19:56:17Z"
+      },
+      {
+        "originalLabel": "documentation",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:11Z",
+        "closedAt": "2026-11-27T19:55:48Z"
+      },
+      {
+        "originalLabel": "question",
+        "reason": "not_planned",
+        "createdAt": "2026-11-27T18:57:12Z",
+        "closedAt": "2026-11-27T19:43:37Z"
+      },
+      {
+        "originalLabel": "question",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:16Z",
+        "closedAt": "2026-11-27T19:55:42Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:19Z",
+        "closedAt": "2026-11-27T19:55:37Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:22Z",
+        "closedAt": "2026-11-27T19:56:19Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:24Z",
+        "closedAt": "2026-11-27T19:55:37Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:26Z",
+        "closedAt": "2026-11-27T19:56:21Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:28Z",
+        "closedAt": "2026-11-27T19:56:24Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:30Z",
+        "closedAt": "2026-11-27T19:56:26Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:32Z",
+        "closedAt": "2026-11-27T19:55:29Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:34Z",
+        "closedAt": "2026-11-27T19:56:28Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:37Z",
+        "closedAt": "2026-11-27T19:56:31Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:39Z",
+        "closedAt": "2026-11-27T19:56:33Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T18:57:41Z",
+        "closedAt": "2026-11-27T19:55:19Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2026-12-12T12:45:00.160Z"
+}
