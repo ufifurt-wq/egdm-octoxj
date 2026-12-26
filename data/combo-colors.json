@@ -1,0 +1,320 @@
+{
+  "plugin": {
+    "totalDownloads": 2868,
+    "stargazers": 6,
+    "createdAt": "2025-01-07T01:38:23Z",
+    "latestReleaseAt": "2026-09-10T21:34:12Z",
+    "lastCommitDate": "2026-12-11T22:54:37Z",
+    "commitCountInLast24Months": 112,
+    "totalReleases": 11,
+    "releases": [
+      {
+        "publishedAt": "2025-01-22T23:18:12Z",
+        "downloads": 22
+      },
+      {
+        "publishedAt": "2025-02-19T21:51:12Z",
+        "downloads": 243
+      },
+      {
+        "publishedAt": "2025-02-26T01:19:52Z",
+        "downloads": 267
+      },
+      {
+        "publishedAt": "2025-03-21T21:42:10Z",
+        "downloads": 538
+      },
+      {
+        "publishedAt": "2026-05-14T00:37:54Z",
+        "downloads": 218
+      },
+      {
+        "publishedAt": "2026-05-15T02:32:02Z",
+        "downloads": 247
+      },
+      {
+        "publishedAt": "2026-05-30T02:07:12Z",
+        "downloads": 212
+      },
+      {
+        "publishedAt": "2026-05-30T03:49:17Z",
+        "downloads": 213
+      },
+      {
+        "publishedAt": "2026-05-30T04:04:46Z",
+        "downloads": 361
+      },
+      {
+        "publishedAt": "2026-09-10T09:01:12Z",
+        "downloads": 207
+      },
+      {
+        "publishedAt": "2026-09-10T21:34:12Z",
+        "downloads": 340
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2025-03-21T01:23:49Z",
+        "closedAt": "2025-03-21T22:42:16Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [
+      {
+        "createdAt": "2025-02-17T04:42:31Z",
+        "closedAt": "2025-02-24T04:26:46Z"
+      },
+      {
+        "createdAt": "2025-02-17T04:42:52Z",
+        "closedAt": "2025-02-26T00:16:22Z"
+      },
+      {
+        "createdAt": "2025-02-17T04:43:06Z",
+        "closedAt": "2025-02-26T00:16:23Z"
+      },
+      {
+        "createdAt": "2025-02-17T04:43:29Z",
+        "closedAt": "2025-02-24T04:26:24Z"
+      },
+      {
+        "createdAt": "2025-02-17T04:43:33Z",
+        "closedAt": "2025-02-26T00:16:23Z"
+      },
+      {
+        "createdAt": "2025-02-17T04:44:04Z",
+        "closedAt": "2025-02-26T00:16:24Z"
+      },
+      {
+        "createdAt": "2025-02-17T04:44:09Z",
+        "closedAt": "2025-02-26T00:16:24Z"
+      },
+      {
+        "createdAt": "2025-02-17T04:44:16Z",
+        "closedAt": "2025-02-26T00:16:25Z"
+      },
+      {
+        "createdAt": "2025-02-17T04:44:21Z",
+        "closedAt": "2025-02-26T00:16:25Z"
+      },
+      {
+        "createdAt": "2025-02-24T04:26:22Z",
+        "closedAt": "2025-02-26T00:16:25Z"
+      },
+      {
+        "createdAt": "2025-02-24T04:26:54Z",
+        "closedAt": "2025-02-26T00:16:26Z"
+      },
+      {
+        "createdAt": "2025-03-03T04:35:35Z",
+        "closedAt": "2025-03-10T04:59:34Z"
+      },
+      {
+        "createdAt": "2025-03-03T04:35:42Z",
+        "closedAt": "2025-03-10T04:59:32Z"
+      },
+      {
+        "createdAt": "2025-03-10T05:00:10Z",
+        "closedAt": "2025-03-21T21:52:35Z"
+      },
+      {
+        "createdAt": "2025-03-24T04:21:39Z",
+        "closedAt": "2025-03-31T04:36:32Z"
+      },
+      {
+        "createdAt": "2025-03-24T04:22:08Z",
+        "closedAt": "2025-04-07T04:43:52Z"
+      },
+      {
+        "createdAt": "2025-03-24T04:22:39Z",
+        "closedAt": "2025-04-07T05:38:40Z"
+      },
+      {
+        "createdAt": "2025-04-21T05:06:41Z",
+        "closedAt": "2025-04-28T04:42:18Z"
+      },
+      {
+        "createdAt": "2025-04-21T05:07:45Z",
+        "closedAt": "2025-05-05T04:45:23Z"
+      },
+      {
+        "createdAt": "2025-04-21T05:08:34Z",
+        "closedAt": "2025-04-28T04:41:41Z"
+      },
+      {
+        "createdAt": "2025-04-28T04:41:45Z",
+        "closedAt": "2025-05-05T04:44:48Z"
+      },
+      {
+        "createdAt": "2025-04-28T04:42:16Z",
+        "closedAt": "2025-05-05T04:46:14Z"
+      },
+      {
+        "createdAt": "2025-04-28T04:42:24Z",
+        "closedAt": "2025-06-09T04:57:05Z"
+      },
+      {
+        "createdAt": "2025-05-05T04:44:26Z",
+        "closedAt": "2025-06-16T04:35:00Z"
+      },
+      {
+        "createdAt": "2025-05-05T04:44:46Z",
+        "closedAt": "2025-05-19T05:05:17Z"
+      },
+      {
+        "createdAt": "2025-05-05T04:45:21Z",
+        "closedAt": "2025-06-17T22:51:26Z"
+      },
+      {
+        "createdAt": "2025-05-05T04:46:13Z",
+        "closedAt": "2025-05-19T05:04:26Z"
+      },
+      {
+        "createdAt": "2025-05-19T05:04:24Z",
+        "closedAt": "2025-06-02T05:17:31Z"
+      },
+      {
+        "createdAt": "2025-05-19T05:04:35Z",
+        "closedAt": "2025-06-17T22:51:21Z"
+      },
+      {
+        "createdAt": "2025-05-19T05:05:03Z",
+        "closedAt": "2025-06-17T22:51:16Z"
+      },
+      {
+        "createdAt": "2025-05-19T05:05:15Z",
+        "closedAt": "2025-06-02T05:18:48Z"
+      },
+      {
+        "createdAt": "2025-06-02T05:17:30Z",
+        "closedAt": "2025-06-16T04:35:06Z"
+      },
+      {
+        "createdAt": "2025-06-02T05:18:47Z",
+        "closedAt": "2025-06-16T04:34:49Z"
+      },
+      {
+        "createdAt": "2025-06-09T05:10:54Z",
+        "closedAt": "2025-06-17T22:51:09Z"
+      },
+      {
+        "createdAt": "2025-06-09T05:15:02Z",
+        "closedAt": "2025-06-17T22:51:04Z"
+      },
+      {
+        "createdAt": "2025-06-16T04:34:47Z",
+        "closedAt": "2025-06-17T22:50:58Z"
+      },
+      {
+        "createdAt": "2025-06-16T04:34:58Z",
+        "closedAt": "2025-06-17T22:50:53Z"
+      },
+      {
+        "createdAt": "2025-06-16T04:35:04Z",
+        "closedAt": "2025-06-17T22:50:48Z"
+      },
+      {
+        "createdAt": "2025-06-16T04:35:14Z",
+        "closedAt": "2025-06-17T22:50:43Z"
+      },
+      {
+        "createdAt": "2025-06-16T04:35:16Z",
+        "closedAt": "2025-06-17T22:50:36Z"
+      },
+      {
+        "createdAt": "2025-06-23T04:42:47Z",
+        "closedAt": "2025-07-03T20:55:07Z"
+      },
+      {
+        "createdAt": "2025-06-23T04:48:43Z",
+        "closedAt": "2025-07-03T20:55:08Z"
+      },
+      {
+        "createdAt": "2025-06-23T04:54:29Z",
+        "closedAt": "2025-07-03T20:55:08Z"
+      },
+      {
+        "createdAt": "2025-06-30T05:26:48Z",
+        "closedAt": "2025-07-03T20:55:09Z"
+      },
+      {
+        "createdAt": "2025-06-30T05:29:31Z",
+        "closedAt": "2025-07-03T20:54:51Z"
+      }
+    ],
+    "mergedPRs": [
+      {
+        "createdAt": "2025-02-24T04:26:44Z",
+        "mergedAt": "2025-02-26T00:15:11Z"
+      },
+      {
+        "createdAt": "2025-03-03T04:35:46Z",
+        "mergedAt": "2025-03-21T04:07:45Z"
+      },
+      {
+        "createdAt": "2025-03-03T04:36:06Z",
+        "mergedAt": "2025-03-21T04:07:33Z"
+      },
+      {
+        "createdAt": "2025-03-03T04:36:32Z",
+        "mergedAt": "2025-03-21T04:06:44Z"
+      },
+      {
+        "createdAt": "2025-03-03T04:37:15Z",
+        "mergedAt": "2025-03-21T04:06:25Z"
+      },
+      {
+        "createdAt": "2025-03-10T04:59:30Z",
+        "mergedAt": "2025-03-21T04:06:15Z"
+      },
+      {
+        "createdAt": "2025-03-10T04:59:56Z",
+        "mergedAt": "2025-03-21T04:06:01Z"
+      },
+      {
+        "createdAt": "2025-03-10T05:00:31Z",
+        "mergedAt": "2025-03-21T04:05:42Z"
+      },
+      {
+        "createdAt": "2025-03-17T05:06:10Z",
+        "mergedAt": "2025-03-21T04:05:28Z"
+      },
+      {
+        "createdAt": "2025-03-24T04:22:52Z",
+        "mergedAt": "2025-04-07T05:38:53Z"
+      },
+      {
+        "createdAt": "2025-03-31T04:38:03Z",
+        "mergedAt": "2025-04-07T05:38:39Z"
+      },
+      {
+        "createdAt": "2025-03-31T04:38:31Z",
+        "mergedAt": "2025-04-07T05:38:25Z"
+      },
+      {
+        "createdAt": "2025-04-07T04:42:38Z",
+        "mergedAt": "2025-04-07T05:38:04Z"
+      },
+      {
+        "createdAt": "2025-04-07T04:43:51Z",
+        "mergedAt": "2025-04-07T05:37:36Z"
+      },
+      {
+        "createdAt": "2025-04-07T06:06:08Z",
+        "mergedAt": "2025-04-09T00:18:23Z"
+      },
+      {
+        "createdAt": "2025-04-14T04:42:14Z",
+        "mergedAt": "2025-04-14T21:55:03Z"
+      },
+      {
+        "createdAt": "2025-04-14T04:42:41Z",
+        "mergedAt": "2025-04-14T21:55:27Z"
+      }
+    ]
+  },
+  "now": "2026-12-26T03:25:07.637Z"
+}
