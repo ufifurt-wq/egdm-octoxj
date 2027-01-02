@@ -1,0 +1,1445 @@
+{
+  "plugin": {
+    "totalDownloads": 29550,
+    "stargazers": 30,
+    "createdAt": "2026-05-12T15:16:47Z",
+    "latestReleaseAt": "2026-12-23T23:27:25Z",
+    "lastCommitDate": "2027-01-02T03:28:32Z",
+    "commitCountInLast24Months": 2739,
+    "totalReleases": 156,
+    "releases": [
+      {
+        "publishedAt": "2026-05-12T15:32:48Z",
+        "downloads": 119
+      },
+      {
+        "publishedAt": "2026-05-12T23:20:16Z",
+        "downloads": 27
+      },
+      {
+        "publishedAt": "2026-05-12T23:40:25Z",
+        "downloads": 26
+      },
+      {
+        "publishedAt": "2026-05-12T23:58:20Z",
+        "downloads": 53
+      },
+      {
+        "publishedAt": "2026-05-13T07:28:38Z",
+        "downloads": 81
+      },
+      {
+        "publishedAt": "2026-05-14T05:46:48Z",
+        "downloads": 47
+      },
+      {
+        "publishedAt": "2026-05-14T13:03:12Z",
+        "downloads": 29
+      },
+      {
+        "publishedAt": "2026-05-15T01:08:43Z",
+        "downloads": 25
+      },
+      {
+        "publishedAt": "2026-05-15T01:07:16Z",
+        "downloads": 52
+      },
+      {
+        "publishedAt": "2026-05-15T22:49:56Z",
+        "downloads": 38
+      },
+      {
+        "publishedAt": "2026-05-16T09:14:59Z",
+        "downloads": 34
+      },
+      {
+        "publishedAt": "2026-05-16T11:25:35Z",
+        "downloads": 59
+      },
+      {
+        "publishedAt": "2026-05-17T08:23:55Z",
+        "downloads": 62
+      },
+      {
+        "publishedAt": "2026-05-18T05:39:24Z",
+        "downloads": 61
+      },
+      {
+        "publishedAt": "2026-05-18T20:34:23Z",
+        "downloads": 63
+      },
+      {
+        "publishedAt": "2026-05-19T14:01:46Z",
+        "downloads": 61
+      },
+      {
+        "publishedAt": "2026-05-20T06:44:57Z",
+        "downloads": 41
+      },
+      {
+        "publishedAt": "2026-05-20T09:29:20Z",
+        "downloads": 71
+      },
+      {
+        "publishedAt": "2026-05-21T07:31:31Z",
+        "downloads": 68
+      },
+      {
+        "publishedAt": "2026-05-22T02:37:27Z",
+        "downloads": 33
+      },
+      {
+        "publishedAt": "2026-05-22T04:01:36Z",
+        "downloads": 60
+      },
+      {
+        "publishedAt": "2026-05-23T02:21:46Z",
+        "downloads": 29
+      },
+      {
+        "publishedAt": "2026-05-23T02:39:56Z",
+        "downloads": 81
+      },
+      {
+        "publishedAt": "2026-05-24T12:09:11Z",
+        "downloads": 79
+      },
+      {
+        "publishedAt": "2026-05-25T08:19:45Z",
+        "downloads": 38
+      },
+      {
+        "publishedAt": "2026-05-25T11:44:15Z",
+        "downloads": 31
+      },
+      {
+        "publishedAt": "2026-05-25T13:26:30Z",
+        "downloads": 45
+      },
+      {
+        "publishedAt": "2026-05-26T01:30:05Z",
+        "downloads": 69
+      },
+      {
+        "publishedAt": "2026-05-26T15:07:23Z",
+        "downloads": 59
+      },
+      {
+        "publishedAt": "2026-05-27T03:30:11Z",
+        "downloads": 45
+      },
+      {
+        "publishedAt": "2026-05-27T07:54:28Z",
+        "downloads": 83
+      },
+      {
+        "publishedAt": "2026-05-28T05:05:30Z",
+        "downloads": 28
+      },
+      {
+        "publishedAt": "2026-05-28T05:32:05Z",
+        "downloads": 87
+      },
+      {
+        "publishedAt": "2026-05-29T02:18:29Z",
+        "downloads": 55
+      },
+      {
+        "publishedAt": "2026-05-29T13:47:30Z",
+        "downloads": 122
+      },
+      {
+        "publishedAt": "2026-05-31T10:44:47Z",
+        "downloads": 49
+      },
+      {
+        "publishedAt": "2026-06-01T02:35:30Z",
+        "downloads": 70
+      },
+      {
+        "publishedAt": "2026-06-01T12:57:14Z",
+        "downloads": 108
+      },
+      {
+        "publishedAt": "2026-06-02T21:34:37Z",
+        "downloads": 58
+      },
+      {
+        "publishedAt": "2026-06-03T14:33:07Z",
+        "downloads": 46
+      },
+      {
+        "publishedAt": "2026-06-04T02:14:41Z",
+        "downloads": 74
+      },
+      {
+        "publishedAt": "2026-06-04T14:27:50Z",
+        "downloads": 72
+      },
+      {
+        "publishedAt": "2026-06-05T04:20:47Z",
+        "downloads": 34
+      },
+      {
+        "publishedAt": "2026-06-05T06:32:42Z",
+        "downloads": 111
+      },
+      {
+        "publishedAt": "2026-06-06T10:01:05Z",
+        "downloads": 36
+      },
+      {
+        "publishedAt": "2026-06-06T14:04:58Z",
+        "downloads": 161
+      },
+      {
+        "publishedAt": "2026-06-08T09:40:42Z",
+        "downloads": 228
+      },
+      {
+        "publishedAt": "2026-06-11T10:42:43Z",
+        "downloads": 254
+      },
+      {
+        "publishedAt": "2026-06-15T04:55:45Z",
+        "downloads": 26
+      },
+      {
+        "publishedAt": "2026-06-15T05:13:38Z",
+        "downloads": 80
+      },
+      {
+        "publishedAt": "2026-06-16T03:07:58Z",
+        "downloads": 39
+      },
+      {
+        "publishedAt": "2026-06-16T06:30:33Z",
+        "downloads": 184
+      },
+      {
+        "publishedAt": "2026-06-18T07:47:55Z",
+        "downloads": 70
+      },
+      {
+        "publishedAt": "2026-06-19T02:30:02Z",
+        "downloads": 89
+      },
+      {
+        "publishedAt": "2026-06-20T04:04:16Z",
+        "downloads": 59
+      },
+      {
+        "publishedAt": "2026-06-20T09:39:24Z",
+        "downloads": 104
+      },
+      {
+        "publishedAt": "2026-06-21T12:41:59Z",
+        "downloads": 81
+      },
+      {
+        "publishedAt": "2026-06-22T04:05:44Z",
+        "downloads": 115
+      },
+      {
+        "publishedAt": "2026-06-23T04:00:38Z",
+        "downloads": 41
+      },
+      {
+        "publishedAt": "2026-06-23T08:10:02Z",
+        "downloads": 87
+      },
+      {
+        "publishedAt": "2026-06-24T01:58:08Z",
+        "downloads": 328
+      },
+      {
+        "publishedAt": "2026-06-28T00:33:59Z",
+        "downloads": 80
+      },
+      {
+        "publishedAt": "2026-06-28T12:18:07Z",
+        "downloads": 128
+      },
+      {
+        "publishedAt": "2026-06-29T08:13:17Z",
+        "downloads": 243
+      },
+      {
+        "publishedAt": "2026-07-01T07:04:10Z",
+        "downloads": 38
+      },
+      {
+        "publishedAt": "2026-07-01T08:24:12Z",
+        "downloads": 71
+      },
+      {
+        "publishedAt": "2026-07-01T11:57:44Z",
+        "downloads": 129
+      },
+      {
+        "publishedAt": "2026-07-02T08:20:55Z",
+        "downloads": 305
+      },
+      {
+        "publishedAt": "2026-07-05T04:51:40Z",
+        "downloads": 69
+      },
+      {
+        "publishedAt": "2026-07-05T12:52:43Z",
+        "downloads": 185
+      },
+      {
+        "publishedAt": "2026-07-07T00:44:09Z",
+        "downloads": 100
+      },
+      {
+        "publishedAt": "2026-07-07T11:45:24Z",
+        "downloads": 48
+      },
+      {
+        "publishedAt": "2026-07-07T13:55:24Z",
+        "downloads": 106
+      },
+      {
+        "publishedAt": "2026-07-08T05:39:50Z",
+        "downloads": 196
+      },
+      {
+        "publishedAt": "2026-07-09T08:08:11Z",
+        "downloads": 173
+      },
+      {
+        "publishedAt": "2026-07-10T07:14:54Z",
+        "downloads": 79
+      },
+      {
+        "publishedAt": "2026-07-10T12:07:35Z",
+        "downloads": 29
+      },
+      {
+        "publishedAt": "2026-07-10T12:20:54Z",
+        "downloads": 173
+      },
+      {
+        "publishedAt": "2026-07-11T15:22:54Z",
+        "downloads": 349
+      },
+      {
+        "publishedAt": "2026-07-13T08:14:44Z",
+        "downloads": 153
+      },
+      {
+        "publishedAt": "2026-07-14T02:50:29Z",
+        "downloads": 298
+      },
+      {
+        "publishedAt": "2026-07-15T09:38:45Z",
+        "downloads": 287
+      },
+      {
+        "publishedAt": "2026-07-17T01:10:45Z",
+        "downloads": 26
+      },
+      {
+        "publishedAt": "2026-07-17T01:29:17Z",
+        "downloads": 34
+      },
+      {
+        "publishedAt": "2026-07-17T01:47:54Z",
+        "downloads": 167
+      },
+      {
+        "publishedAt": "2026-07-18T03:02:49Z",
+        "downloads": 375
+      },
+      {
+        "publishedAt": "2026-07-20T12:33:43Z",
+        "downloads": 112
+      },
+      {
+        "publishedAt": "2026-07-21T05:44:10Z",
+        "downloads": 61
+      },
+      {
+        "publishedAt": "2026-07-21T08:08:56Z",
+        "downloads": 176
+      },
+      {
+        "publishedAt": "2026-07-22T05:44:46Z",
+        "downloads": 327
+      },
+      {
+        "publishedAt": "2026-07-24T01:40:04Z",
+        "downloads": 123
+      },
+      {
+        "publishedAt": "2026-07-24T13:10:33Z",
+        "downloads": 246
+      },
+      {
+        "publishedAt": "2026-07-26T05:59:31Z",
+        "downloads": 250
+      },
+      {
+        "publishedAt": "2026-07-27T14:13:23Z",
+        "downloads": 216
+      },
+      {
+        "publishedAt": "2026-07-29T05:49:55Z",
+        "downloads": 169
+      },
+      {
+        "publishedAt": "2026-07-30T02:17:18Z",
+        "downloads": 265
+      },
+      {
+        "publishedAt": "2026-07-31T08:24:54Z",
+        "downloads": 158
+      },
+      {
+        "publishedAt": "2026-08-01T04:47:47Z",
+        "downloads": 316
+      },
+      {
+        "publishedAt": "2026-08-03T07:39:46Z",
+        "downloads": 226
+      },
+      {
+        "publishedAt": "2026-08-05T00:51:15Z",
+        "downloads": 440
+      },
+      {
+        "publishedAt": "2026-08-07T11:48:15Z",
+        "downloads": 632
+      },
+      {
+        "publishedAt": "2026-08-12T01:46:01Z",
+        "downloads": 670
+      },
+      {
+        "publishedAt": "2026-08-17T08:12:14Z",
+        "downloads": 107
+      },
+      {
+        "publishedAt": "2026-08-18T02:19:31Z",
+        "downloads": 180
+      },
+      {
+        "publishedAt": "2026-08-19T07:01:55Z",
+        "downloads": 300
+      },
+      {
+        "publishedAt": "2026-08-21T06:39:24Z",
+        "downloads": 219
+      },
+      {
+        "publishedAt": "2026-08-23T00:14:15Z",
+        "downloads": 311
+      },
+      {
+        "publishedAt": "2026-08-25T04:29:58Z",
+        "downloads": 318
+      },
+      {
+        "publishedAt": "2026-08-27T08:11:39Z",
+        "downloads": 316
+      },
+      {
+        "publishedAt": "2026-08-29T23:29:57Z",
+        "downloads": 324
+      },
+      {
+        "publishedAt": "2026-09-01T08:08:37Z",
+        "downloads": 264
+      },
+      {
+        "publishedAt": "2026-09-03T04:00:01Z",
+        "downloads": 374
+      },
+      {
+        "publishedAt": "2026-09-04T06:01:17Z",
+        "downloads": 167
+      },
+      {
+        "publishedAt": "2026-09-05T11:12:55Z",
+        "downloads": 193
+      },
+      {
+        "publishedAt": "2026-09-07T02:17:42Z",
+        "downloads": 461
+      },
+      {
+        "publishedAt": "2026-09-10T04:43:52Z",
+        "downloads": 333
+      },
+      {
+        "publishedAt": "2026-09-12T14:54:51Z",
+        "downloads": 45
+      },
+      {
+        "publishedAt": "2026-09-12T15:09:09Z",
+        "downloads": 322
+      },
+      {
+        "publishedAt": "2026-09-15T05:38:08Z",
+        "downloads": 325
+      },
+      {
+        "publishedAt": "2026-09-17T13:04:27Z",
+        "downloads": 160
+      },
+      {
+        "publishedAt": "2026-09-18T05:05:40Z",
+        "downloads": 377
+      },
+      {
+        "publishedAt": "2026-09-21T06:07:40Z",
+        "downloads": 287
+      },
+      {
+        "publishedAt": "2026-09-23T00:55:47Z",
+        "downloads": 377
+      },
+      {
+        "publishedAt": "2026-09-25T03:19:40Z",
+        "downloads": 405
+      },
+      {
+        "publishedAt": "2026-09-28T06:00:02Z",
+        "downloads": 320
+      },
+      {
+        "publishedAt": "2026-09-30T00:38:02Z",
+        "downloads": 324
+      },
+      {
+        "publishedAt": "2026-10-02T04:54:44Z",
+        "downloads": 359
+      },
+      {
+        "publishedAt": "2026-10-05T08:09:01Z",
+        "downloads": 410
+      },
+      {
+        "publishedAt": "2026-10-08T05:51:34Z",
+        "downloads": 415
+      },
+      {
+        "publishedAt": "2026-10-11T07:30:39Z",
+        "downloads": 615
+      },
+      {
+        "publishedAt": "2026-10-16T04:38:56Z",
+        "downloads": 128
+      },
+      {
+        "publishedAt": "2026-10-17T06:50:27Z",
+        "downloads": 156
+      },
+      {
+        "publishedAt": "2026-10-18T12:25:17Z",
+        "downloads": 575
+      },
+      {
+        "publishedAt": "2026-10-23T09:49:33Z",
+        "downloads": 132
+      },
+      {
+        "publishedAt": "2026-10-24T10:35:22Z",
+        "downloads": 211
+      },
+      {
+        "publishedAt": "2026-10-26T04:25:26Z",
+        "downloads": 288
+      },
+      {
+        "publishedAt": "2026-10-28T02:17:54Z",
+        "downloads": 315
+      },
+      {
+        "publishedAt": "2026-10-30T03:51:28Z",
+        "downloads": 804
+      },
+      {
+        "publishedAt": "2026-11-06T16:11:18Z",
+        "downloads": 92
+      },
+      {
+        "publishedAt": "2026-11-07T15:25:17Z",
+        "downloads": 571
+      },
+      {
+        "publishedAt": "2026-11-12T11:48:12Z",
+        "downloads": 22
+      },
+      {
+        "publishedAt": "2026-11-12T13:44:59Z",
+        "downloads": 47
+      },
+      {
+        "publishedAt": "2026-11-13T01:52:18Z",
+        "downloads": 121
+      },
+      {
+        "publishedAt": "2026-11-14T05:07:52Z",
+        "downloads": 460
+      },
+      {
+        "publishedAt": "2026-11-18T12:47:30Z",
+        "downloads": 211
+      },
+      {
+        "publishedAt": "2026-11-20T11:59:39Z",
+        "downloads": 360
+      },
+      {
+        "publishedAt": "2026-11-24T03:28:19Z",
+        "downloads": 574
+      },
+      {
+        "publishedAt": "2026-11-30T08:53:46Z",
+        "downloads": 208
+      },
+      {
+        "publishedAt": "2026-12-02T05:39:48Z",
+        "downloads": 9
+      },
+      {
+        "publishedAt": "2026-12-02T06:22:00Z",
+        "downloads": 261
+      },
+      {
+        "publishedAt": "2026-12-04T23:47:17Z",
+        "downloads": 470
+      },
+      {
+        "publishedAt": "2026-12-09T22:32:49Z",
+        "downloads": 222
+      },
+      {
+        "publishedAt": "2026-12-12T02:25:55Z",
+        "downloads": 480
+      },
+      {
+        "publishedAt": "2026-12-16T12:00:35Z",
+        "downloads": 195
+      },
+      {
+        "publishedAt": "2026-12-18T02:39:52Z",
+        "downloads": 499
+      },
+      {
+        "publishedAt": "2026-12-23T23:27:25Z",
+        "downloads": 738
+      }
+    ],
+    "openIssues": [
+      {
+        "label": "feature_request",
+        "createdAt": "2026-07-04T14:08:09Z"
+      }
+    ],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-05-26T09:14:27Z",
+        "closedAt": "2026-05-27T03:38:28Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-05-26T09:35:46Z",
+        "closedAt": "2026-05-27T03:42:28Z"
+      },
+      {
+        "originalLabel": "question",
+        "reason": "completed",
+        "createdAt": "2026-05-28T03:48:39Z",
+        "closedAt": "2026-06-05T07:37:46Z"
+      },
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-06-25T11:11:52Z",
+        "closedAt": "2026-06-28T12:30:27Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-06-27T10:49:50Z",
+        "closedAt": "2026-07-01T12:06:07Z"
+      },
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-07-04T14:02:49Z",
+        "closedAt": "2026-07-05T04:59:19Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-08-22T22:17:21Z",
+        "closedAt": "2026-08-23T00:22:05Z"
+      },
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-09-08T17:05:15Z",
+        "closedAt": "2026-09-08T17:37:34Z"
+      },
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-10-17T14:50:43Z",
+        "closedAt": "2026-10-18T12:09:46Z"
+      },
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-10-25T16:18:23Z",
+        "closedAt": "2026-10-26T04:04:47Z"
+      },
+      {
+        "originalLabel": "question",
+        "reason": "completed",
+        "createdAt": "2026-10-26T14:09:04Z",
+        "closedAt": "2026-11-02T12:07:31Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-10-28T01:13:14Z",
+        "closedAt": "2026-10-28T04:14:30Z"
+      },
+      {
+        "originalLabel": "other",
+        "reason": "completed",
+        "createdAt": "2026-11-27T11:19:53Z",
+        "closedAt": "2026-12-04T08:12:14Z"
+      }
+    ],
+    "openPRs": [
+      {
+        "createdAt": "2026-12-26T03:26:46Z"
+      }
+    ],
+    "closedPRs": [
+      {
+        "createdAt": "2026-05-28T15:31:24Z",
+        "closedAt": "2026-05-29T02:31:15Z"
+      },
+      {
+        "createdAt": "2026-05-28T15:31:35Z",
+        "closedAt": "2026-05-29T02:33:58Z"
+      },
+      {
+        "createdAt": "2026-07-16T13:25:05Z",
+        "closedAt": "2026-07-17T00:09:09Z"
+      },
+      {
+        "createdAt": "2026-08-05T00:55:05Z",
+        "closedAt": "2026-08-05T00:58:25Z"
+      },
+      {
+        "createdAt": "2026-08-05T00:55:18Z",
+        "closedAt": "2026-08-05T00:58:26Z"
+      },
+      {
+        "createdAt": "2026-09-03T02:48:59Z",
+        "closedAt": "2026-09-03T04:00:16Z"
+      },
+      {
+        "createdAt": "2026-09-03T03:59:10Z",
+        "closedAt": "2026-09-03T04:06:02Z"
+      },
+      {
+        "createdAt": "2026-09-30T06:57:40Z",
+        "closedAt": "2026-10-13T02:38:02Z"
+      },
+      {
+        "createdAt": "2026-10-29T13:25:13Z",
+        "closedAt": "2026-10-29T15:51:28Z"
+      },
+      {
+        "createdAt": "2026-12-24T00:05:48Z",
+        "closedAt": "2026-12-24T03:36:46Z"
+      }
+    ],
+    "mergedPRs": [
+      {
+        "createdAt": "2026-05-21T12:28:23Z",
+        "mergedAt": "2026-05-21T12:37:48Z"
+      },
+      {
+        "createdAt": "2026-05-28T15:31:09Z",
+        "mergedAt": "2026-05-29T02:32:34Z"
+      },
+      {
+        "createdAt": "2026-05-29T04:35:28Z",
+        "mergedAt": "2026-05-29T04:39:29Z"
+      },
+      {
+        "createdAt": "2026-06-11T13:25:12Z",
+        "mergedAt": "2026-06-12T08:43:02Z"
+      },
+      {
+        "createdAt": "2026-06-11T13:25:57Z",
+        "mergedAt": "2026-06-12T08:43:06Z"
+      },
+      {
+        "createdAt": "2026-06-18T13:25:09Z",
+        "mergedAt": "2026-06-19T01:29:10Z"
+      },
+      {
+        "createdAt": "2026-06-25T13:23:56Z",
+        "mergedAt": "2026-06-25T13:55:55Z"
+      },
+      {
+        "createdAt": "2026-06-25T13:24:46Z",
+        "mergedAt": "2026-06-25T13:55:33Z"
+      },
+      {
+        "createdAt": "2026-06-25T13:24:53Z",
+        "mergedAt": "2026-06-25T13:55:47Z"
+      },
+      {
+        "createdAt": "2026-07-02T13:24:36Z",
+        "mergedAt": "2026-07-03T01:05:39Z"
+      },
+      {
+        "createdAt": "2026-07-02T13:24:45Z",
+        "mergedAt": "2026-07-03T01:06:10Z"
+      },
+      {
+        "createdAt": "2026-07-09T13:25:16Z",
+        "mergedAt": "2026-07-10T07:16:35Z"
+      },
+      {
+        "createdAt": "2026-07-09T13:25:43Z",
+        "mergedAt": "2026-07-10T07:35:25Z"
+      },
+      {
+        "createdAt": "2026-07-09T13:25:52Z",
+        "mergedAt": "2026-07-10T07:18:09Z"
+      },
+      {
+        "createdAt": "2026-07-09T13:25:59Z",
+        "mergedAt": "2026-07-10T07:17:56Z"
+      },
+      {
+        "createdAt": "2026-07-14T07:17:59Z",
+        "mergedAt": "2026-07-14T08:34:05Z"
+      },
+      {
+        "createdAt": "2026-07-14T07:18:06Z",
+        "mergedAt": "2026-07-14T08:34:17Z"
+      },
+      {
+        "createdAt": "2026-07-14T07:18:13Z",
+        "mergedAt": "2026-07-14T08:34:40Z"
+      },
+      {
+        "createdAt": "2026-07-16T13:25:14Z",
+        "mergedAt": "2026-07-16T23:39:09Z"
+      },
+      {
+        "createdAt": "2026-07-23T13:24:17Z",
+        "mergedAt": "2026-07-24T01:18:03Z"
+      },
+      {
+        "createdAt": "2026-07-23T13:24:49Z",
+        "mergedAt": "2026-07-24T01:20:21Z"
+      },
+      {
+        "createdAt": "2026-07-30T13:24:03Z",
+        "mergedAt": "2026-07-31T00:48:59Z"
+      },
+      {
+        "createdAt": "2026-07-30T13:24:07Z",
+        "mergedAt": "2026-07-31T00:48:20Z"
+      },
+      {
+        "createdAt": "2026-07-30T13:24:59Z",
+        "mergedAt": "2026-07-31T01:15:41Z"
+      },
+      {
+        "createdAt": "2026-07-30T13:25:10Z",
+        "mergedAt": "2026-07-31T00:49:40Z"
+      },
+      {
+        "createdAt": "2026-07-30T13:25:16Z",
+        "mergedAt": "2026-07-31T00:53:32Z"
+      },
+      {
+        "createdAt": "2026-08-04T14:57:02Z",
+        "mergedAt": "2026-08-05T00:53:41Z"
+      },
+      {
+        "createdAt": "2026-08-06T13:24:04Z",
+        "mergedAt": "2026-08-07T01:18:25Z"
+      },
+      {
+        "createdAt": "2026-08-06T13:25:10Z",
+        "mergedAt": "2026-08-07T02:02:29Z"
+      },
+      {
+        "createdAt": "2026-08-13T13:23:43Z",
+        "mergedAt": "2026-08-13T23:41:14Z"
+      },
+      {
+        "createdAt": "2026-08-13T13:24:22Z",
+        "mergedAt": "2026-08-13T23:43:09Z"
+      },
+      {
+        "createdAt": "2026-08-13T13:24:33Z",
+        "mergedAt": "2026-08-13T23:41:34Z"
+      },
+      {
+        "createdAt": "2026-08-20T13:25:15Z",
+        "mergedAt": "2026-08-21T00:27:58Z"
+      },
+      {
+        "createdAt": "2026-08-27T13:24:48Z",
+        "mergedAt": "2026-08-27T15:35:12Z"
+      },
+      {
+        "createdAt": "2026-09-03T13:24:49Z",
+        "mergedAt": "2026-09-04T00:42:00Z"
+      },
+      {
+        "createdAt": "2026-09-03T13:25:02Z",
+        "mergedAt": "2026-09-04T00:59:45Z"
+      },
+      {
+        "createdAt": "2026-09-04T06:00:27Z",
+        "mergedAt": "2026-09-04T22:39:05Z"
+      },
+      {
+        "createdAt": "2026-09-10T04:43:13Z",
+        "mergedAt": "2026-09-10T04:45:05Z"
+      },
+      {
+        "createdAt": "2026-09-10T13:25:11Z",
+        "mergedAt": "2026-09-11T00:48:10Z"
+      },
+      {
+        "createdAt": "2026-09-17T13:24:36Z",
+        "mergedAt": "2026-09-18T04:32:12Z"
+      },
+      {
+        "createdAt": "2026-09-24T13:24:59Z",
+        "mergedAt": "2026-09-25T02:59:51Z"
+      },
+      {
+        "createdAt": "2026-09-24T13:25:11Z",
+        "mergedAt": "2026-09-24T21:49:15Z"
+      },
+      {
+        "createdAt": "2026-10-01T13:30:54Z",
+        "mergedAt": "2026-10-02T03:11:40Z"
+      },
+      {
+        "createdAt": "2026-10-01T13:31:03Z",
+        "mergedAt": "2026-10-02T00:14:09Z"
+      },
+      {
+        "createdAt": "2026-10-01T13:31:14Z",
+        "mergedAt": "2026-10-02T02:57:01Z"
+      },
+      {
+        "createdAt": "2026-10-08T05:49:26Z",
+        "mergedAt": "2026-10-08T11:13:45Z"
+      },
+      {
+        "createdAt": "2026-10-08T05:49:41Z",
+        "mergedAt": "2026-10-08T11:14:49Z"
+      },
+      {
+        "createdAt": "2026-10-08T13:26:11Z",
+        "mergedAt": "2026-10-08T15:47:53Z"
+      },
+      {
+        "createdAt": "2026-10-08T13:26:20Z",
+        "mergedAt": "2026-10-08T15:37:41Z"
+      },
+      {
+        "createdAt": "2026-10-08T13:26:27Z",
+        "mergedAt": "2026-10-08T15:39:37Z"
+      },
+      {
+        "createdAt": "2026-10-08T13:26:35Z",
+        "mergedAt": "2026-10-08T15:43:35Z"
+      },
+      {
+        "createdAt": "2026-10-08T13:26:43Z",
+        "mergedAt": "2026-10-08T15:58:34Z"
+      },
+      {
+        "createdAt": "2026-10-11T07:30:08Z",
+        "mergedAt": "2026-10-11T08:26:18Z"
+      },
+      {
+        "createdAt": "2026-10-15T13:23:49Z",
+        "mergedAt": "2026-10-15T14:53:15Z"
+      },
+      {
+        "createdAt": "2026-10-15T13:23:58Z",
+        "mergedAt": "2026-10-15T14:57:07Z"
+      },
+      {
+        "createdAt": "2026-10-15T13:24:56Z",
+        "mergedAt": "2026-10-15T21:24:31Z"
+      },
+      {
+        "createdAt": "2026-10-15T13:25:04Z",
+        "mergedAt": "2026-10-15T21:25:28Z"
+      },
+      {
+        "createdAt": "2026-10-15T13:25:12Z",
+        "mergedAt": "2026-10-15T21:26:01Z"
+      },
+      {
+        "createdAt": "2026-10-15T13:25:19Z",
+        "mergedAt": "2026-10-15T21:31:10Z"
+      },
+      {
+        "createdAt": "2026-10-15T13:25:28Z",
+        "mergedAt": "2026-10-15T21:28:07Z"
+      },
+      {
+        "createdAt": "2026-10-19T10:52:31Z",
+        "mergedAt": "2026-10-23T07:50:42Z"
+      },
+      {
+        "createdAt": "2026-10-21T07:33:32Z",
+        "mergedAt": "2026-10-21T11:35:31Z"
+      },
+      {
+        "createdAt": "2026-10-22T13:24:52Z",
+        "mergedAt": "2026-10-22T15:15:37Z"
+      },
+      {
+        "createdAt": "2026-10-22T13:25:02Z",
+        "mergedAt": "2026-10-22T14:52:53Z"
+      },
+      {
+        "createdAt": "2026-10-22T13:25:08Z",
+        "mergedAt": "2026-10-22T15:20:26Z"
+      },
+      {
+        "createdAt": "2026-10-23T08:11:35Z",
+        "mergedAt": "2026-10-24T10:33:29Z"
+      },
+      {
+        "createdAt": "2026-10-24T10:51:43Z",
+        "mergedAt": "2026-10-26T04:23:36Z"
+      },
+      {
+        "createdAt": "2026-10-24T13:02:57Z",
+        "mergedAt": "2026-10-24T15:32:29Z"
+      },
+      {
+        "createdAt": "2026-10-26T07:59:32Z",
+        "mergedAt": "2026-10-28T02:16:08Z"
+      },
+      {
+        "createdAt": "2026-10-28T02:17:20Z",
+        "mergedAt": "2026-10-28T03:26:43Z"
+      },
+      {
+        "createdAt": "2026-10-28T02:17:38Z",
+        "mergedAt": "2026-10-28T03:31:01Z"
+      },
+      {
+        "createdAt": "2026-10-28T03:28:13Z",
+        "mergedAt": "2026-10-30T03:49:59Z"
+      },
+      {
+        "createdAt": "2026-10-29T13:25:28Z",
+        "mergedAt": "2026-10-29T15:04:36Z"
+      },
+      {
+        "createdAt": "2026-10-29T15:51:42Z",
+        "mergedAt": "2026-10-29T15:54:28Z"
+      },
+      {
+        "createdAt": "2026-10-30T21:20:50Z",
+        "mergedAt": "2026-11-06T16:09:28Z"
+      },
+      {
+        "createdAt": "2026-11-05T13:24:13Z",
+        "mergedAt": "2026-11-05T15:06:47Z"
+      },
+      {
+        "createdAt": "2026-11-05T13:24:59Z",
+        "mergedAt": "2026-11-05T21:55:21Z"
+      },
+      {
+        "createdAt": "2026-11-05T13:25:09Z",
+        "mergedAt": "2026-11-05T22:00:03Z"
+      },
+      {
+        "createdAt": "2026-11-05T13:25:15Z",
+        "mergedAt": "2026-11-05T22:15:10Z"
+      },
+      {
+        "createdAt": "2026-11-05T13:25:21Z",
+        "mergedAt": "2026-11-05T22:24:31Z"
+      },
+      {
+        "createdAt": "2026-11-05T13:25:28Z",
+        "mergedAt": "2026-11-05T22:18:42Z"
+      },
+      {
+        "createdAt": "2026-11-05T15:07:56Z",
+        "mergedAt": "2026-11-05T22:29:56Z"
+      },
+      {
+        "createdAt": "2026-11-06T07:03:25Z",
+        "mergedAt": "2026-11-06T08:16:22Z"
+      },
+      {
+        "createdAt": "2026-11-07T02:04:56Z",
+        "mergedAt": "2026-11-07T15:23:26Z"
+      },
+      {
+        "createdAt": "2026-11-08T02:08:04Z",
+        "mergedAt": "2026-11-12T11:46:34Z"
+      },
+      {
+        "createdAt": "2026-11-12T13:24:21Z",
+        "mergedAt": "2026-11-12T21:46:15Z"
+      },
+      {
+        "createdAt": "2026-11-12T13:24:51Z",
+        "mergedAt": "2026-11-12T21:29:45Z"
+      },
+      {
+        "createdAt": "2026-11-12T13:24:59Z",
+        "mergedAt": "2026-11-12T15:05:43Z"
+      },
+      {
+        "createdAt": "2026-11-12T13:25:05Z",
+        "mergedAt": "2026-11-12T15:09:11Z"
+      },
+      {
+        "createdAt": "2026-11-12T13:25:16Z",
+        "mergedAt": "2026-11-12T15:13:32Z"
+      },
+      {
+        "createdAt": "2026-11-12T13:25:45Z",
+        "mergedAt": "2026-11-12T13:36:00Z"
+      },
+      {
+        "createdAt": "2026-11-12T15:07:16Z",
+        "mergedAt": "2026-11-13T01:50:48Z"
+      },
+      {
+        "createdAt": "2026-11-13T10:33:15Z",
+        "mergedAt": "2026-11-13T17:47:15Z"
+      },
+      {
+        "createdAt": "2026-11-13T17:48:48Z",
+        "mergedAt": "2026-11-14T05:06:25Z"
+      },
+      {
+        "createdAt": "2026-11-14T23:11:31Z",
+        "mergedAt": "2026-11-18T12:45:47Z"
+      },
+      {
+        "createdAt": "2026-11-18T07:44:49Z",
+        "mergedAt": "2026-11-18T11:42:41Z"
+      },
+      {
+        "createdAt": "2026-11-18T23:17:40Z",
+        "mergedAt": "2026-11-20T11:58:08Z"
+      },
+      {
+        "createdAt": "2026-11-19T13:25:13Z",
+        "mergedAt": "2026-11-19T14:50:14Z"
+      },
+      {
+        "createdAt": "2026-11-19T13:25:25Z",
+        "mergedAt": "2026-11-19T14:54:15Z"
+      },
+      {
+        "createdAt": "2026-11-19T13:25:37Z",
+        "mergedAt": "2026-11-19T14:57:10Z"
+      },
+      {
+        "createdAt": "2026-11-19T13:25:46Z",
+        "mergedAt": "2026-11-19T14:59:58Z"
+      },
+      {
+        "createdAt": "2026-11-20T07:32:40Z",
+        "mergedAt": "2026-11-20T11:48:23Z"
+      },
+      {
+        "createdAt": "2026-11-20T23:29:09Z",
+        "mergedAt": "2026-11-24T03:26:19Z"
+      },
+      {
+        "createdAt": "2026-11-24T02:58:42Z",
+        "mergedAt": "2026-11-24T03:15:20Z"
+      },
+      {
+        "createdAt": "2026-11-24T06:56:35Z",
+        "mergedAt": "2026-11-30T08:51:32Z"
+      },
+      {
+        "createdAt": "2026-11-26T13:24:03Z",
+        "mergedAt": "2026-11-26T15:20:47Z"
+      },
+      {
+        "createdAt": "2026-11-26T13:24:50Z",
+        "mergedAt": "2026-11-26T22:27:16Z"
+      },
+      {
+        "createdAt": "2026-11-26T13:25:00Z",
+        "mergedAt": "2026-11-26T15:52:37Z"
+      },
+      {
+        "createdAt": "2026-11-26T13:25:07Z",
+        "mergedAt": "2026-11-26T15:43:18Z"
+      },
+      {
+        "createdAt": "2026-11-29T06:48:41Z",
+        "mergedAt": "2026-11-29T06:55:58Z"
+      },
+      {
+        "createdAt": "2026-11-29T06:48:50Z",
+        "mergedAt": "2026-11-29T07:00:06Z"
+      },
+      {
+        "createdAt": "2026-11-29T06:48:57Z",
+        "mergedAt": "2026-11-29T07:03:58Z"
+      },
+      {
+        "createdAt": "2026-11-29T06:49:10Z",
+        "mergedAt": "2026-11-29T07:08:06Z"
+      },
+      {
+        "createdAt": "2026-11-30T00:09:55Z",
+        "mergedAt": "2026-11-30T03:07:33Z"
+      },
+      {
+        "createdAt": "2026-11-30T00:10:06Z",
+        "mergedAt": "2026-11-30T03:12:56Z"
+      },
+      {
+        "createdAt": "2026-11-30T13:03:45Z",
+        "mergedAt": "2026-12-02T05:38:08Z"
+      },
+      {
+        "createdAt": "2026-12-01T00:12:07Z",
+        "mergedAt": "2026-12-01T03:23:05Z"
+      },
+      {
+        "createdAt": "2026-12-01T00:12:18Z",
+        "mergedAt": "2026-12-01T03:27:33Z"
+      },
+      {
+        "createdAt": "2026-12-01T03:28:45Z",
+        "mergedAt": "2026-12-01T07:31:32Z"
+      },
+      {
+        "createdAt": "2026-12-02T00:15:39Z",
+        "mergedAt": "2026-12-02T00:39:57Z"
+      },
+      {
+        "createdAt": "2026-12-02T03:06:54Z",
+        "mergedAt": "2026-12-02T03:30:06Z"
+      },
+      {
+        "createdAt": "2026-12-02T06:14:33Z",
+        "mergedAt": "2026-12-02T06:20:10Z"
+      },
+      {
+        "createdAt": "2026-12-02T06:31:01Z",
+        "mergedAt": "2026-12-04T23:45:01Z"
+      },
+      {
+        "createdAt": "2026-12-03T03:30:25Z",
+        "mergedAt": "2026-12-03T11:28:54Z"
+      },
+      {
+        "createdAt": "2026-12-04T13:56:08Z",
+        "mergedAt": "2026-12-04T23:28:33Z"
+      },
+      {
+        "createdAt": "2026-12-05T00:01:01Z",
+        "mergedAt": "2026-12-09T22:30:32Z"
+      },
+      {
+        "createdAt": "2026-12-05T00:02:46Z",
+        "mergedAt": "2026-12-05T03:21:32Z"
+      },
+      {
+        "createdAt": "2026-12-05T00:02:55Z",
+        "mergedAt": "2026-12-05T03:14:53Z"
+      },
+      {
+        "createdAt": "2026-12-06T00:02:39Z",
+        "mergedAt": "2026-12-06T03:23:57Z"
+      },
+      {
+        "createdAt": "2026-12-09T00:05:59Z",
+        "mergedAt": "2026-12-09T02:43:57Z"
+      },
+      {
+        "createdAt": "2026-12-09T18:06:40Z",
+        "mergedAt": "2026-12-09T21:49:09Z"
+      },
+      {
+        "createdAt": "2026-12-10T00:05:44Z",
+        "mergedAt": "2026-12-10T02:41:03Z"
+      },
+      {
+        "createdAt": "2026-12-10T00:05:58Z",
+        "mergedAt": "2026-12-10T03:07:20Z"
+      },
+      {
+        "createdAt": "2026-12-10T00:30:12Z",
+        "mergedAt": "2026-12-12T02:23:33Z"
+      },
+      {
+        "createdAt": "2026-12-11T00:06:17Z",
+        "mergedAt": "2026-12-11T03:55:39Z"
+      },
+      {
+        "createdAt": "2026-12-12T00:02:56Z",
+        "mergedAt": "2026-12-12T00:57:28Z"
+      },
+      {
+        "createdAt": "2026-12-12T00:03:07Z",
+        "mergedAt": "2026-12-12T01:00:35Z"
+      },
+      {
+        "createdAt": "2026-12-12T00:14:35Z",
+        "mergedAt": "2026-12-12T02:06:52Z"
+      },
+      {
+        "createdAt": "2026-12-12T09:05:18Z",
+        "mergedAt": "2026-12-16T11:58:11Z"
+      },
+      {
+        "createdAt": "2026-12-13T00:02:36Z",
+        "mergedAt": "2026-12-13T03:24:15Z"
+      },
+      {
+        "createdAt": "2026-12-13T00:02:44Z",
+        "mergedAt": "2026-12-13T04:18:56Z"
+      },
+      {
+        "createdAt": "2026-12-13T00:02:50Z",
+        "mergedAt": "2026-12-13T04:26:10Z"
+      },
+      {
+        "createdAt": "2026-12-14T00:09:04Z",
+        "mergedAt": "2026-12-14T03:57:48Z"
+      },
+      {
+        "createdAt": "2026-12-14T00:09:12Z",
+        "mergedAt": "2026-12-14T03:24:20Z"
+      },
+      {
+        "createdAt": "2026-12-14T00:09:19Z",
+        "mergedAt": "2026-12-14T03:42:23Z"
+      },
+      {
+        "createdAt": "2026-12-16T00:06:01Z",
+        "mergedAt": "2026-12-16T03:24:08Z"
+      },
+      {
+        "createdAt": "2026-12-16T00:06:14Z",
+        "mergedAt": "2026-12-16T03:39:33Z"
+      },
+      {
+        "createdAt": "2026-12-16T09:15:01Z",
+        "mergedAt": "2026-12-16T11:51:42Z"
+      },
+      {
+        "createdAt": "2026-12-16T21:38:46Z",
+        "mergedAt": "2026-12-18T02:37:44Z"
+      },
+      {
+        "createdAt": "2026-12-17T00:06:18Z",
+        "mergedAt": "2026-12-17T03:25:33Z"
+      },
+      {
+        "createdAt": "2026-12-18T00:06:28Z",
+        "mergedAt": "2026-12-18T02:11:39Z"
+      },
+      {
+        "createdAt": "2026-12-18T00:06:35Z",
+        "mergedAt": "2026-12-18T02:22:32Z"
+      },
+      {
+        "createdAt": "2026-12-18T01:55:15Z",
+        "mergedAt": "2026-12-18T02:33:09Z"
+      },
+      {
+        "createdAt": "2026-12-18T07:38:16Z",
+        "mergedAt": "2026-12-23T23:25:00Z"
+      },
+      {
+        "createdAt": "2026-12-19T00:02:52Z",
+        "mergedAt": "2026-12-19T03:24:32Z"
+      },
+      {
+        "createdAt": "2026-12-20T00:02:51Z",
+        "mergedAt": "2026-12-20T03:24:31Z"
+      },
+      {
+        "createdAt": "2026-12-21T00:09:10Z",
+        "mergedAt": "2026-12-21T03:24:24Z"
+      },
+      {
+        "createdAt": "2026-12-22T00:06:03Z",
+        "mergedAt": "2026-12-22T03:24:42Z"
+      },
+      {
+        "createdAt": "2026-12-23T11:40:33Z",
+        "mergedAt": "2026-12-23T18:13:01Z"
+      },
+      {
+        "createdAt": "2026-12-26T00:02:24Z",
+        "mergedAt": "2026-12-26T03:24:36Z"
+      },
+      {
+        "createdAt": "2026-12-26T00:02:35Z",
+        "mergedAt": "2026-12-26T03:53:48Z"
+      },
+      {
+        "createdAt": "2026-12-30T00:05:57Z",
+        "mergedAt": "2026-12-30T03:24:49Z"
+      },
+      {
+        "createdAt": "2026-12-31T00:05:50Z",
+        "mergedAt": "2026-12-31T00:09:06Z"
+      },
+      {
+        "createdAt": "2026-12-31T00:05:55Z",
+        "mergedAt": "2026-12-31T00:22:52Z"
+      },
+      {
+        "createdAt": "2026-12-31T00:24:23Z",
+        "mergedAt": "2026-12-31T00:40:08Z"
+      },
+      {
+        "createdAt": "2027-01-01T00:10:33Z",
+        "mergedAt": "2027-01-01T00:22:12Z"
+      },
+      {
+        "createdAt": "2027-01-02T00:01:52Z",
+        "mergedAt": "2027-01-02T00:08:39Z"
+      },
+      {
+        "createdAt": "2027-01-02T00:02:01Z",
+        "mergedAt": "2027-01-02T00:17:39Z"
+      }
+    ]
+  },
+  "now": "2027-01-02T03:44:16.206Z"
+}

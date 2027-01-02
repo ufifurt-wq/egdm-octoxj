@@ -1,0 +1,90 @@
+{
+  "plugin": {
+    "totalDownloads": 61,
+    "stargazers": 1,
+    "createdAt": "2026-12-29T15:24:04Z",
+    "latestReleaseAt": "2026-12-31T02:15:07Z",
+    "lastCommitDate": "2027-01-01T21:42:13Z",
+    "commitCountInLast24Months": 52,
+    "totalReleases": 4,
+    "releases": [
+      {
+        "publishedAt": "2026-12-29T22:54:23Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-12-30T00:28:59Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-31T02:15:07Z",
+        "downloads": 53
+      },
+      {
+        "publishedAt": "2027-01-01T21:03:19Z",
+        "downloads": 3
+      }
+    ],
+    "openIssues": [
+      {
+        "label": "feature_request",
+        "createdAt": "2026-12-31T01:03:06Z"
+      },
+      {
+        "label": "feature_request",
+        "createdAt": "2026-12-31T01:03:09Z"
+      },
+      {
+        "label": "bug",
+        "createdAt": "2026-12-31T15:01:55Z"
+      }
+    ],
+    "closedIssues": [
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-12-31T01:03:13Z",
+        "closedAt": "2026-12-31T13:58:59Z"
+      },
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-12-31T02:25:10Z",
+        "closedAt": "2026-12-31T13:59:08Z"
+      },
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-12-31T02:25:13Z",
+        "closedAt": "2026-12-31T13:59:08Z"
+      },
+      {
+        "originalLabel": "feature_request",
+        "reason": "completed",
+        "createdAt": "2026-12-31T02:25:17Z",
+        "closedAt": "2026-12-31T13:59:15Z"
+      },
+      {
+        "originalLabel": "documentation",
+        "reason": "completed",
+        "createdAt": "2026-12-31T02:25:21Z",
+        "closedAt": "2026-12-31T13:59:33Z"
+      },
+      {
+        "originalLabel": "documentation",
+        "reason": "completed",
+        "createdAt": "2026-12-31T02:25:23Z",
+        "closedAt": "2026-12-31T13:59:33Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [
+      {
+        "createdAt": "2026-12-29T22:31:07Z",
+        "closedAt": "2026-12-29T22:35:36Z"
+      }
+    ],
+    "mergedPRs": []
+  },
+  "now": "2027-01-02T03:55:23.101Z"
+}
